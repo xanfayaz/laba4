@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fast Food Delivery</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header class="header">
+            <a href="#" class="header__logo logo">
+                <img src="logo.png" alt="Chef Hat" class="logo__icon">
+                <span class="logo__text">Foo</span>
+            </a>
+
+            <nav class="header__nav nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#" class="nav__link nav__link--active">Home</a></li>
+                    <li class="nav__item"><a href="#" class="nav__link">Menu</a></li>
+                    <li class="nav__item"><a href="#" class="nav__link">Contact</a></li>
+                    <li class="nav__item"><a href="#" class="nav__link">Shop</a></li>
+                </ul>
+            </nav>
+
+            <div class="header__actions actions">
+                
+                <div class="actions__search-group"> 
+                    
+                    <div class="actions__search search">
+                        <img src="search.png" alt="Search" class="search__icon">
+                        <input type="text" class="search__input" placeholder="Search">
+                    </div>
+                    
+                    <div class="actions__cart cart">
+                        <img src="grocerycart.png" alt="Cart" class="cart__icon">
+                        <span class="cart__badge">2</span>
+                    </div>
+
+                </div>
+            </div>
+        </header>
+
+        <main class="main">
+            <section class="hero">
+                
+                <div class="hero__content">
+                    <h1 class="hero__title">
+                        <span class="hero__title--orange">Fast</span> 
+                        <div class="hero__subtitle-group">
+                            <span class="hero__title--black">Food</span>
+                            <span class="hero__title--black">Delivery</span>
+                        </div>
+                    </h1>
+                    
+                    <p class="hero__description">
+                        Sed ut perspiciatis unde omnis iste natus sit voluptatem accusantium doloremque laudantium.
+                    </p>
+
+                    <div class="hero__buttons">
+                        <button class="btn btn--primary">Order Now</button>
+                        <button class="btn btn--secondary">
+                            <div class="btn__icon-wrapper">
+                                <img src="triangle.png" alt="Play" class="btn__play-icon">
+                            </div>
+                            Watch Video
+                        </button>
+                    </div>
+
+                    <div class="hero__rating rating">
+                        <div class="rating__stars">
+                            <img src="star.png" alt="star">
+                            <img src="star.png" alt="star">
+                            <img src="star.png" alt="star">
+                            <img src="star.png" alt="star">
+                            <img src="star.png" alt="star">
+                        </div>
+                        <p class="rating__text">
+                            <span class="rating__score">5 star rating</span><br>
+                            based on 1788 reviews
+                        </p>
+                    </div>
+                </div>
+
+                <div class="hero__image-wrapper">
+                    <img src="food.png" alt="Fast Food Explosion" class="hero__img">
+                </div>
+
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>
